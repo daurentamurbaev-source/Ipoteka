@@ -13,10 +13,11 @@
   <header class="header">
     <a class="brand" href="#home" aria-label="Qarzy Guide"><span>Q</span> qarzy<span>guide</span></a>
     <nav><a href="#mortgage">Ипотека</a><a href="#auto">Автокредиты</a><a href="#compare">Сравнение</a></nav>
-    <button class="location">Казахстан <b>⌄</b></button>
+    <div class="header-tools"><select id="city" aria-label="Город"><option>Алматы</option><option>Астана</option><option>Шымкент</option><option>Караганда</option><option>Актобе</option><option>Весь Казахстан</option></select><div class="language"><button class="lang active" data-lang="ru">РУС</button><button class="lang" data-lang="kk">ҚАЗ</button></div></div>
   </header>
 
   <main id="app"></main>
+  <footer class="feedback"><div><div class="eyebrow">ОБРАТНАЯ СВЯЗЬ</div><h2>Поможем найти<br>подходящее решение</h2><p>Оставьте вопрос — мы подскажем, где уточнить условия программы.</p></div><form id="feedback-form" class="feedback-form"><label>Ваше имя<input required placeholder="Как к вам обращаться?" /></label><label>Телефон или e-mail<input required placeholder="Для ответа на ваш вопрос" /></label><label>Вопрос<textarea required placeholder="Например, нужна ипотека в Алматы"></textarea></label><button class="send-btn" type="submit">Отправить сообщение →</button><p class="form-status" id="form-status"></p></form></footer>
 
   <template id="home-template">
     <section class="hero" id="home">
