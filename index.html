@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qarzy Guide — кредиты Казахстана</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Qarzy Guide"><span>Q</span> qarzy<span>guide</span></a>
+    <nav><a href="#mortgage">Ипотека</a><a href="#auto">Автокредиты</a><a href="#compare">Сравнение</a></nav>
+    <button class="location">Казахстан <b>⌄</b></button>
+  </header>
+
+  <main id="app"></main>
+
+  <template id="home-template">
+    <section class="hero" id="home">
+      <div class="eyebrow">ФИНАНСОВЫЙ НАВИГАТОР · KZ</div>
+      <h1>Выберите кредит,<br><em>который вам подходит</em></h1>
+      <p>Актуальные программы банков Казахстана, условия и расчёт ежемесячного платежа — в одном месте.</p>
+      <div class="live"><i></i> Обновление предложений <strong>сегодня, 10:30</strong></div>
+    </section>
+    <section class="split">
+      <button class="category mortgage-bg" data-route="mortgage">
+        <span class="category-number">01</span><span class="category-label">Жильё</span>
+        <h2>Ипотечные<br>программы</h2><p>Государственные, льготные, стандартные и партнёрские решения</p>
+        <span class="arrow">↗</span>
+      </button>
+      <button class="category auto-bg" data-route="auto">
+        <span class="category-number">02</span><span class="category-label">Автомобиль</span>
+        <h2>Автокредиты</h2><p>Новые и подержанные авто, льготные программы и предложения дилеров</p>
+        <span class="arrow">↗</span>
+      </button>
+    </section>
+    <section class="numbers"><div><b>24</b><span>программы</span></div><div><b>12</b><span>банков</span></div><div><b>86</b><span>застройщиков и дилеров</span></div><div><b>Ежедневно</b><span>проверяем условия</span></div></section>
+  </template>
+
+  <template id="catalog-template">
+    <section class="page-head"><button class="back" data-route="home">← На главную</button><div class="eyebrow" id="catalog-kicker"></div><h1 id="catalog-title"></h1><p id="catalog-description"></p></section>
+    <section class="catalog-tools"><div class="chips" id="chips"></div><span class="update-status"><i></i> Данные проверены сегодня</span></section>
+    <section class="program-grid" id="program-grid"></section>
+    <section class="trust"><div><span>01</span><h3>Понятные условия</h3><p>Ставки, первоначальный взнос и срок собраны в одной карточке.</p></div><div><span>02</span><h3>Проверенные партнёры</h3><p>Показываем банки, застройщиков и официальных дилеров.</p></div><div><span>03</span><h3>Расчёт за минуту</h3><p>Настройте сумму и срок прямо на странице предложения.</p></div></section>
+  </template>
+
+  <template id="banks-template">
+    <section class="page-head compact"><button class="back" data-route="catalog">← Все программы</button><div class="eyebrow" id="program-type"></div><h1 id="program-name"></h1><p id="program-summary"></p></section>
+    <section class="bank-grid" id="bank-grid"></section>
+  </template>
+
+  <template id="detail-template">
+    <section class="detail-top"><button class="back" data-route="banks">← К банкам программы</button><div class="program-tag" id="detail-tag"></div><h1 id="detail-title"></h1><p id="detail-intro"></p></section>
+    <section class="detail-layout"><article class="terms" id="terms"></article><aside class="calculator" id="calculator"></aside></section>
+    <section class="partners"><div><div class="eyebrow">ПАРТНЁРЫ ПРОГРАММЫ</div><h2 id="partner-title"></h2><p>Уточняйте наличие объектов и автомобилей у партнёра перед подачей заявки.</p></div><div class="partner-list" id="partner-list"></div></section>
+  </template>
+
+  <template id="compare-template">
+    <section class="page-head compact"><button class="back" data-route="home">← На главную</button><div class="eyebrow">ИНСТРУМЕНТ ВЫБОРА</div><h1>Сравнение предложений</h1><p>Добавьте до трёх программ, чтобы увидеть ключевые условия рядом.</p></section><section class="compare-empty"><div>⇄</div><h2>Пока нечего сравнивать</h2><p>Откройте программу и нажмите «Добавить к сравнению».</p><button class="dark-btn" data-route="mortgage">Посмотреть программы</button></section>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
